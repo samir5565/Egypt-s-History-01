@@ -1,0 +1,19 @@
+/موقع-الآثار/
+├── index.html
+├── about-site.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── images/
+    ├── logo-icon.png
+    ├── 001About-Site.jpeg
+    ├── العصر-الفرعوني.jpg
+    ├── greco.jpg
+    ├── roman.jpg
+    ├── coptic.jpg
+    ├── islamic.jpeg
+    ├── refundable.jpeg
+    ├── Modern-discoveries.jpeg
+    ├── Historic-buildings.jpg
+    └── ... (بقية الصور)
